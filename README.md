@@ -2,7 +2,7 @@
 
 [![Home page of Rosalee Banks's website](site-preview.jpg)](https://rosaleebanks.github.io/portfolio/)
 
-I'm a PhD student in Criminal Justice at Temple University. My website is the home for my research, teaching, service, and creative work.
+I'm a PhD student in Criminal Justice at Temple University. Here is my personal website:) 
 
 **[Visit my website](https://rosaleebanks.github.io/portfolio/)**
 
